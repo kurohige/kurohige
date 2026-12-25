@@ -2,13 +2,15 @@
 
 **Software Developer** · Java, Scala and TypeScript · backend and full-stack
 
-I have four years of building production services and web applications, mostly in **logistics, energy and
-IoT**. Two examples:
+I have more than five years of software development experience, most of it building production services and
+web applications in **logistics, energy and IoT**. Three examples:
 
 - **Transportation management system.** I built and owned a core microservice of a platform that carries
   more than 10,000 shipments and 500,000 events a day. Scala, Akka, Kafka, Cassandra, event sourcing and CQRS.
 - **Smart metering platform.** As one of two developers, I built a live map of the device fleet, tested with
   300,000 devices, and the service that delivers data to clients every day. Java, Spring Boot, PostGIS and Angular.
+- **Android app for tire retailers.** As a consultant for a global tire manufacturer, I worked in Java on the
+  app that retailers used to browse catalogs and order tires.
 
 I work on both the backend and the frontend, and I build desktop and mobile apps in my free time.
 
